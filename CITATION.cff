@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the associated article and this software release."
+title: "Bike rebalancing and maintenance under imperfect failure observability"
+type: software
+authors:
+  - family-names: "Authors"
+    given-names: "Anonymous"
+version: "1.0.0"
+date-released: "2026-07-20"
+license: MIT

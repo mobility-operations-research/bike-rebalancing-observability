@@ -1,0 +1,10 @@
+name: bike-rebalancing-observability
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - numpy>=1.24,<3
+  - pandas>=2.0,<3
+  - scipy>=1.11,<2
+  - matplotlib>=3.7,<4

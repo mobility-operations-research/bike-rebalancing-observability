@@ -1,0 +1,15 @@
+{
+  "main_rows": 300,
+  "ablation_rows": 120,
+  "main_missing_cells": [],
+  "main_unexpected_cells": [],
+  "ablation_missing_cells": [],
+  "ablation_unexpected_cells": [],
+  "main_duplicate_cells": 0,
+  "ablation_duplicate_cells": 0,
+  "main_all_checks_passed": true,
+  "ablation_all_checks_passed": true,
+  "main_seeds_paired_within_replication": true,
+  "ablation_seeds_paired_within_replication": true,
+  "all_integrity_checks_passed": true
+}

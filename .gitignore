@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.spyproject/
+.DS_Store
+Thumbs.db
+
+# Generated full experiment directories
+reproduced/
+results/
+runs/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Local validation and generated archives
+VERIFICATION_REPORT.json
+*_outputs.zip

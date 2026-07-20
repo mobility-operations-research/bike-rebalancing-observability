@@ -1,0 +1,16 @@
+information_regime,policy,mean_rank,median_rank,win_count,win_rate
+partial,baseline_mip,4.05,4.0,0,0.0
+partial,s1_exploration_two_stage,3.15,3.0,2,0.1
+partial,s2_rolling_mip,1.8,1.5,10,0.5
+partial,s3_role_specialised,1.9,2.0,8,0.4
+partial,simheuristic_service_guarded,4.1,4.5,0,0.0
+perfect,baseline_mip,1.05,1.0,19,0.95
+perfect,s1_exploration_two_stage,1.95,2.0,1,0.05
+perfect,s2_rolling_mip,3.3,3.0,0,0.0
+perfect,s3_role_specialised,3.8,4.0,0,0.0
+perfect,simheuristic_service_guarded,4.9,5.0,0,0.0
+prior_only,baseline_mip,4.8,5.0,0,0.0
+prior_only,s1_exploration_two_stage,2.9,3.0,0,0.0
+prior_only,s2_rolling_mip,2.1,2.0,3,0.15
+prior_only,s3_role_specialised,1.15,1.0,17,0.85
+prior_only,simheuristic_service_guarded,4.05,4.0,0,0.0

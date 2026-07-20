@@ -1,0 +1,19 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  syntax-and-saved-analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: python -m compileall -q src
+      - name: Saved-analysis smoke test
+        run: |
+          bike-rebalancing-analyze             --main data/processed/main_results.csv             --ablation data/processed/ablation_results.csv             --output /tmp/statistical-smoke             --bootstrap 100             --signflip 100             --dpi 100

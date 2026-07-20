@@ -1,0 +1,2 @@
+Selected replication: 15
+Selection rule: minimum sum of squared cell-standardized deviations over service loss, broken backlog, and active operational minutes.

@@ -1,0 +1,11 @@
+{
+  "software_version": "1.0.0",
+  "main_input": "data/processed/main_results.csv",
+  "ablation_input": "data/processed/ablation_results.csv",
+  "generated_outputs": "outputs/",
+  "main_rows": 300,
+  "ablation_rows": 120,
+  "simulation_rerun_required_for_statistical_outputs": false,
+  "analysis_command": "bike-rebalancing-analyze",
+  "package_layout": "src/bike_rebalancing"
+}

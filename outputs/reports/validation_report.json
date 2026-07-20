@@ -1,0 +1,72 @@
+{
+  "all_passed": true,
+  "checks": {
+    "event_keyed_crn": true,
+    "prior_only_no_current_state_leakage": true,
+    "all_policy_physical_checks": true,
+    "all_policy_finite_metrics": true,
+    "same_seed_baseline_reproducibility": true,
+    "baseline_derived_lexicographic_tiebreak": true,
+    "same_seed_s2_reproducibility": true,
+    "same_seed_simheuristic_reproducibility": true,
+    "same_seed_base_heuristic_reproducibility": true,
+    "policy_decisions_independent_of_monetary_coefficients": true,
+    "s1_artificial_waiting_removed": true,
+    "s1_residual_revisit_supported": true,
+    "rolling_service_donor_receiver_strata": true,
+    "s2_joint_station_exclusivity": true,
+    "s3_joint_station_exclusivity": true,
+    "s3_role_constraints_enforced": true,
+    "s3_common_lexicographic_objective": true,
+    "simheuristic_joint_fleet_rollout": true,
+    "simheuristic_candidate_common_random_numbers": true,
+    "simheuristic_minimum_improvement_fallback_rule": true,
+    "simheuristic_risk_aware_cvar": true,
+    "simheuristic_base_safety_gate": true,
+    "simheuristic_ablation_is_solver_free": true,
+    "controlled_revisit_cap": true,
+    "rolling_compute_budget_respected": true,
+    "simheuristic_individual_idle_without_retirement": true,
+    "joint_epoch_time_synchronised": true,
+    "simheuristic_rollout_state_uncertainty": true,
+    "baseline_not_worse_than_no_action_service": true
+  },
+  "policy_summaries": {
+    "baseline": {
+      "service": 3,
+      "broken": 5,
+      "effort_minutes": 160.73922939635287,
+      "reference_cost": 203.80879857220697
+    },
+    "s1": {
+      "service": 4,
+      "broken": 4,
+      "effort_minutes": 209.14871549083654,
+      "reference_cost": 232.69466411047
+    },
+    "s2": {
+      "service": 0,
+      "broken": 0,
+      "effort_minutes": 188.11122061378222,
+      "reference_cost": 252.1856694383335
+    },
+    "s3": {
+      "service": 0,
+      "broken": 0,
+      "effort_minutes": 223.78205568476886,
+      "reference_cost": 277.1633379121596
+    },
+    "simheuristic": {
+      "service": 2,
+      "broken": 4,
+      "effort_minutes": 264.2919718385458,
+      "reference_cost": 258.8036507120876
+    },
+    "sim_base": {
+      "service": 5,
+      "broken": 9,
+      "effort_minutes": 267.5753645830381,
+      "reference_cost": 263.87837916635965
+    }
+  }
+}
